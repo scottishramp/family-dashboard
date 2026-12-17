@@ -48,7 +48,7 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
   }
   function loadVotd(){
     if(!window.fetch)return;
-    fetch('votd.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+    fetch('https://scottishramp.github.io/family-dashboard/votd.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
       if(render(d)){try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}}
     }).catch(function(){});
   }
@@ -59,5 +59,5 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
 // Data-updated stamp: bump DATA_UPDATED (ISO, CT offset) whenever the dashboard data changes.
 const DATA_UPDATED = "2026-12-15T17:45:00-06:00";
 (function(){var el=document.getElementById('data-updated');if(!el)return;var d=new Date(DATA_UPDATED);if(isNaN(d))return;var day=d.toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'America/Chicago'});var t=d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',hour12:true,timeZone:'America/Chicago'});el.textContent='\u00b7 data updated '+day+', '+t;
-var v=document.getElementById('dash-version');if(v&&window.fetch){fetch('manifest.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(m){if(m&&m.version)v.textContent='v '+String(m.version).slice(0,7);}).catch(function(){});}})();
+var v=document.getElementById('dash-version');if(v&&window.fetch){fetch('https://scottishramp.github.io/family-dashboard/manifest.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(m){if(m&&m.version)v.textContent='v '+String(m.version).slice(0,7);}).catch(function(){});}})();
 </script></body></html>
