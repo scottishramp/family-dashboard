@@ -47,5 +47,5 @@ jobs:
           git config user.name "AgentCore"
           git config user.email "scottishramp@gmail.com"
           git commit -m "votd: $(python3 -c "import json;d=json.load(open('votd.json'));print(d['date'],d['reference'])")"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
