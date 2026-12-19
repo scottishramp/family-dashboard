@@ -40,7 +40,7 @@ jobs:
         if: ${{ !inputs.probe }}
         run: |
           git add votd.json
-          if [ -f votd-image.jpg ]; then git add votd-image.jpg; fi
+          git add -A -- 'votd-image*.jpg'
           if git diff --cached --quiet; then
             echo "votd unchanged"; exit 0
           fi

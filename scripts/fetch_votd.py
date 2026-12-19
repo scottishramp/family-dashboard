@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Fetch today's YouVersion Verse of the Day (text + verse art) and write votd.json
-and votd-image.jpg.
+and votd-image.jpg plus votd-image-N.jpg for every
+English image of the passage (rotation).
 
 Needs env YOUVERSION_APP_KEY. On any failure of the verse text it exits non-zero
 WITHOUT touching votd.json, so the dashboard keeps showing the last good verse.
@@ -126,6 +127,37 @@ def probe(key, day):
             print(label, "-> HTTP", e.code, e.read()[:200])
 
 
+MAX_IMAGES = 8
+PUBLIC_BASE = "https://scottishramp.github.io/family-dashboard/"
+
+
+def download(u):
+    if not u or not u.startswith("https://"):
+        return None
+    sep = "&" if "?" in u else "?"
+    for q in [sep + "size=card", ""]:
+        try:
+            req = urllib.request.Request(u + q, headers={"User-Agent": "family-dashboard"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                b = r.read()
+            if b[:3] == b"\xff\xd8\xff" or b[:8] == b"\x89PNG\r\n\x1a\n" or b[:4] == b"RIFF":
+                return b
+        except Exception as e:
+            print("image download failed: %s" % type(e).__name__, file=sys.stderr)
+    return None
+
+
+def meta_of(m):
+    return {
+        "attribution": " ".join((m.get("attribution") or "").split()),
+        "language_tag": m.get("language_tag"),
+        "passage_id": m.get("passage_id"),
+        "width": m.get("width"),
+        "height": m.get("height"),
+        "aspect_ratio": m.get("aspect_ratio"),
+    }
+
+
 def fetch_art(key, day):
     """Return (image_bytes, meta) for today's verse art, or (None, None)."""
     try:
@@ -135,37 +167,77 @@ def fetch_art(key, day):
             print("no verse art for day %d" % day, file=sys.stderr)
             return None, None
         m = get("/images/" + urllib.parse.quote(iid, safe=""), key)
-        u = m.get("image_url")
-        if not u or not u.startswith("https://"):
-            raise ValueError("no https image_url")
-        sep = "&" if "?" in u else "?"
-        data = None
-        for q in [sep + "size=card", ""]:
-            try:
-                req = urllib.request.Request(u + q, headers={"User-Agent": "family-dashboard"})
-                with urllib.request.urlopen(req, timeout=60) as r:
-                    ctype = r.headers.get("Content-Type", "")
-                    b = r.read()
-                if b[:3] == b"\xff\xd8\xff" or b[:8] == b"\x89PNG\r\n\x1a\n" or b[:4] == b"RIFF":
-                    data = b
-                    break
-                print("image not recognized (%s)" % ctype, file=sys.stderr)
-            except Exception as e:
-                print("image download failed: %s" % type(e).__name__, file=sys.stderr)
+        data = download(m.get("image_url"))
         if not data:
             return None, None
-        meta = {
-            "attribution": " ".join((m.get("attribution") or "").split()),
-            "language_tag": m.get("language_tag"),
-            "passage_id": m.get("passage_id"),
-            "width": m.get("width"),
-            "height": m.get("height"),
-            "aspect_ratio": m.get("aspect_ratio"),
-        }
-        return data, meta
+        return data, meta_of(m)
     except Exception as e:
         print("verse art failed: %s" % type(e).__name__, file=sys.stderr)
         return None, None
+
+
+def fetch_passage_images(key, passage_id):
+    """All English verse art for the passage: list of (bytes, meta). None on API failure."""
+    try:
+        items, token, pages = [], None, 0
+        while True:
+            params = [("passage_id", passage_id), ("language_ranges[]", "en"), ("page_size", "50")]
+            if token:
+                params.append(("page_token", token))
+            url = API + "/images?" + urllib.parse.urlencode(params)
+            req = urllib.request.Request(url, headers={"X-YVP-App-Key": key, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                status, body = r.status, r.read()
+            pages += 1
+            if status == 204 or not body:
+                break
+            d = json.loads(body)
+            items.extend(d.get("data", []))
+            token = d.get("next_page_token")
+            if not token or pages >= 5 or len(items) >= 40:
+                break
+        out = []
+        for it in items:
+            if it.get("language_tag") not in (None, "en"):
+                continue
+            b = download(it.get("image_url"))
+            if b:
+                out.append((b, meta_of(it)))
+        return out
+    except Exception as e:
+        print("passage images failed: %s" % type(e).__name__, file=sys.stderr)
+        return None
+
+
+def write_if_changed(path, data):
+    try:
+        if open(path, "rb").read() == data:
+            return
+    except FileNotFoundError:
+        pass
+    with open(path, "wb") as f:
+        f.write(data)
+
+
+def save_images(images):
+    """images: list of (bytes, meta). First goes to votd-image.jpg; all go to votd-image-N.jpg."""
+    import glob, re
+    entries = []
+    for i, (b, meta) in enumerate(images):
+        name = "votd-image-%d.jpg" % i
+        write_if_changed(os.path.join(ROOT, name), b)
+        h = hashlib.sha256(b).hexdigest()
+        e = dict(meta or {})
+        e["url"] = PUBLIC_BASE + name + "?v=" + h[:12]
+        e["sha256"] = h
+        entries.append(e)
+    if images:
+        write_if_changed(IMG, images[0][0])
+    keep = {"votd-image-%d.jpg" % i for i in range(len(images))}
+    for f in glob.glob(os.path.join(ROOT, "votd-image-*.jpg")):
+        if re.match(r"votd-image-\d+\.jpg$", os.path.basename(f)) and os.path.basename(f) not in keep:
+            os.remove(f)
+    return entries
 
 
 def main():
@@ -206,20 +278,32 @@ def main():
             }
             if not out["version"]["abbreviation"] or not out["copyright"]:
                 raise ValueError("missing version/copyright attribution")
+            imgs = []
             if art:
-                h = hashlib.sha256(art).hexdigest()[:12]
-                out["image"] = dict(art_meta or {})
-                out["image"]["url"] = IMG_PUBLIC + "?v=" + h
-                out["image"]["sha256"] = hashlib.sha256(art).hexdigest()
-                if not os.path.exists(IMG) or open(IMG, "rb").read() != art:
-                    with open(IMG, "wb") as f:
-                        f.write(art)
-            else:
-                # Keep the previous image only if it belongs to the same day.
+                imgs.append((art, art_meta))
+            extra = fetch_passage_images(key, passage_id)
+            if extra:
+                seen = {hashlib.sha256(b).hexdigest() for b, _ in imgs}
+                for b, m in extra:
+                    h = hashlib.sha256(b).hexdigest()
+                    if h not in seen:
+                        seen.add(h)
+                        imgs.append((b, m))
+            imgs = imgs[:MAX_IMAGES]
+            if imgs:
+                entries = save_images(imgs)
+                out["image"] = dict(entries[0])
+                out["image"]["url"] = IMG_PUBLIC + "?v=" + entries[0]["sha256"][:12]
+                out["images"] = entries
+            elif extra is None or not art:
+                # Art fetch failed: keep the previous images only if they belong to the same day.
                 try:
                     old = json.load(open(OUT, encoding="utf-8"))
-                    if old.get("date") == out["date"] and old.get("image"):
-                        out["image"] = old["image"]
+                    if old.get("date") == out["date"]:
+                        if old.get("image"):
+                            out["image"] = old["image"]
+                        if old.get("images"):
+                            out["images"] = old["images"]
                 except Exception:
                     pass
             new = json.dumps(out, indent=2, ensure_ascii=False) + "\n"
@@ -230,7 +314,7 @@ def main():
             if old_s != new:
                 with open(OUT, "w", encoding="utf-8") as f:
                     f.write(new)
-            print("votd %s %s (%s) image=%s" % (out["date"], out["reference"], out["version"]["abbreviation"], "yes" if out.get("image") else "no"))
+            print("votd %s %s (%s) image=%s images=%d" % (out["date"], out["reference"], out["version"]["abbreviation"], "yes" if out.get("image") else "no", len(out.get("images") or [])))
             return
         except Exception as e:  # try next version
             last_err = e
