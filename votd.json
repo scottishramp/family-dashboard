@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-18",
-  "day_of_year": 352,
-  "passage_id": "HEB.11.1",
-  "reference": "Hebrews 11:1",
-  "text": "Now faith is confidence in what we hope for and assurance about what we do not see.",
+  "date": "2026-12-19",
+  "day_of_year": 353,
+  "passage_id": "ISA.7.14",
+  "reference": "Isaiah 7:14",
+  "text": "Therefore the Lord himself will give you a sign: The virgin will conceive and give birth to a son, and will call him Immanuel.",
   "version": {
     "id": 111,
     "abbreviation": "NIV",
@@ -15,11 +15,11 @@
   "image": {
     "attribution": "© YouVersion",
     "language_tag": "en",
-    "passage_id": "HEB.11.1",
+    "passage_id": "ISA.7.14",
     "width": 1280,
     "height": 1280,
     "aspect_ratio": 1.0,
-    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=097b451ae5f0",
-    "sha256": "097b451ae5f012e7fa22bc25ff5028a52356467f749ae7ee660c44b3beb9e022"
+    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=3b2ea48cb2a9",
+    "sha256": "3b2ea48cb2a95cb4d1652dee4befd23fe9619b8b9c56da716b3ab009aece81c6"
   }
 }
