@@ -70,6 +70,52 @@ def probe(key, day):
             print("image_id is null")
     except urllib.error.HTTPError as e:
         print("votd en -> HTTP", e.code)
+    # Multiple images? List all art for today's passage (en), paging, and hash each download.
+    try:
+        import hashlib
+        v = get("/verse-of-the-days/%d" % day, key)
+        pid = v["passage_id"]
+        votd_hash = None
+        try:
+            ve = get("/verse-of-the-days/%d" % day, key, [("language_ranges[]", "en")])
+            if ve.get("image_id"):
+                m = get("/images/" + urllib.parse.quote(ve["image_id"], safe=""), key)
+                b = urllib.request.urlopen(urllib.request.Request(m["image_url"] + "?size=card", headers={"User-Agent": "family-dashboard"}), timeout=30).read()
+                votd_hash = hashlib.sha256(b).hexdigest()[:12]
+        except Exception as e:
+            print("votd image hash failed", type(e).__name__)
+        print("votd image sha12:", votd_hash)
+        token = None; n = 0; pages = 0
+        while True:
+            params = [("passage_id", pid), ("language_ranges[]", "en"), ("page_size", "50")]
+            if token: params.append(("page_token", token))
+            url = API + "/images?" + urllib.parse.urlencode(params)
+            req = urllib.request.Request(url, headers={"X-YVP-App-Key": key, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                status = r.status
+                body = r.read()
+            pages += 1
+            if status == 204 or not body:
+                print("images for", pid, "-> 204 no content"); break
+            d = json.loads(body)
+            print("images for", pid, "page", pages, "total_size:", d.get("total_size"), "count:", len(d.get("data", [])), "next:", bool(d.get("next_page_token")))
+            for it in d.get("data", []):
+                n += 1
+                try:
+                    b = urllib.request.urlopen(urllib.request.Request(it["image_url"] + "?size=card", headers={"User-Agent": "family-dashboard"}), timeout=30).read()
+                    h = hashlib.sha256(b).hexdigest()[:12]
+                except Exception as e:
+                    h = "err:" + type(e).__name__
+                print("  #%d passage=%s lang=%s %sx%s ar=%s attr=%s sha12=%s%s" % (n, it.get("passage_id"), it.get("language_tag"), it.get("width"), it.get("height"), it.get("aspect_ratio"), it.get("attribution"), h, " (VOTD image)" if h == votd_hash else ""))
+            token = d.get("next_page_token")
+            if not token or pages > 10: break
+        try:
+            d = get("/images", key, [("passage_id", pid), ("page_size", "99")])
+            print("images for", pid, "all languages: total_size", d.get("total_size"), "count", len(d.get("data", [])))
+        except urllib.error.HTTPError as e:
+            print("images all languages -> HTTP", e.code)
+    except urllib.error.HTTPError as e:
+        print("images by passage -> HTTP", e.code, e.read()[:200])
     for label, path, params in [
         ("images list", "/images", [("language_ranges[]", "en"), ("page_size", "2")]),
     ]:
