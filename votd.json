@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-21",
-  "day_of_year": 355,
-  "passage_id": "LUK.1.49",
-  "reference": "Luke 1:49",
-  "text": "for the Mighty One has done great things for me— holy is his name.",
+  "date": "2026-12-22",
+  "day_of_year": 356,
+  "passage_id": "LUK.2.7",
+  "reference": "Luke 2:7",
+  "text": "and she gave birth to her firstborn, a son. She wrapped him in cloths and placed him in a manger, because there was no guest room available for them.",
   "version": {
     "id": 111,
     "abbreviation": "NIV",
@@ -15,33 +15,43 @@
   "image": {
     "attribution": "© YouVersion",
     "language_tag": "en",
-    "passage_id": "LUK.1.49",
+    "passage_id": "LUK.2.7",
     "width": 1280,
     "height": 1280,
     "aspect_ratio": 1.0,
-    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=56527423d06a",
-    "sha256": "56527423d06ab6dfd1ef349da601a58d13e741d78d3187694f9a455a43cc5ee0"
+    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=8f80db7adc35",
+    "sha256": "8f80db7adc355c6a7cc20fb74a65e5aafaa1e6f553aa147b4f7a1bb10beb752f"
   },
   "images": [
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "LUK.1.49",
+      "passage_id": "LUK.2.7",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=56527423d06a",
-      "sha256": "56527423d06ab6dfd1ef349da601a58d13e741d78d3187694f9a455a43cc5ee0"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=8f80db7adc35",
+      "sha256": "8f80db7adc355c6a7cc20fb74a65e5aafaa1e6f553aa147b4f7a1bb10beb752f"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "LUK.1.49",
+      "passage_id": "LUK.2.7",
+      "width": 1280,
+      "height": 2276,
+      "aspect_ratio": 0.562,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=0a21c9284607",
+      "sha256": "0a21c9284607cc8e9479f7458546b34b3ebb6af594ddacaa0afdb396b29bee29"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "LUK.2.6-7",
       "width": 1080,
       "height": 1920,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=8fb6344561bb",
-      "sha256": "8fb6344561bbdc8395cc94fb84aeab6479f7363a40c7c0d654b661e6737b7700"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=5ac1b88994c8",
+      "sha256": "5ac1b88994c8d3c3d2a398b83a178ddfaa019e817352d49cfdc32f6688ae5026"
     }
   ]
 }
