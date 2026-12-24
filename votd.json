@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-23",
-  "day_of_year": 357,
-  "passage_id": "LUK.2.9-10",
-  "reference": "Luke 2:9-10",
-  "text": "An angel of the Lord appeared to them, and the glory of the Lord shone around them, and they were terrified. But the angel said to them, “Do not be afraid. I bring you good news that will cause great joy for all the people.",
+  "date": "2026-12-24",
+  "day_of_year": 358,
+  "passage_id": "LUK.2.11",
+  "reference": "Luke 2:11",
+  "text": "Today in the town of David a Savior has been born to you; he is the Messiah, the Lord.",
   "version": {
     "id": 111,
     "abbreviation": "NIV",
@@ -15,33 +15,53 @@
   "image": {
     "attribution": "© YouVersion",
     "language_tag": "en",
-    "passage_id": "LUK.2.9-10",
+    "passage_id": "LUK.2.11",
     "width": 1280,
     "height": 1280,
     "aspect_ratio": 1.0,
-    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=c2d1d89fe166",
-    "sha256": "c2d1d89fe1667eba2936d8bab378d78d8541d891d70047db1d5c9f056aea35c1"
+    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=22e383b0c15d",
+    "sha256": "22e383b0c15de8646934fd40ae05f3520e705ceced1ebbd71289553fa3fa9ead"
   },
   "images": [
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "LUK.2.9-10",
+      "passage_id": "LUK.2.11",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=c2d1d89fe166",
-      "sha256": "c2d1d89fe1667eba2936d8bab378d78d8541d891d70047db1d5c9f056aea35c1"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=22e383b0c15d",
+      "sha256": "22e383b0c15de8646934fd40ae05f3520e705ceced1ebbd71289553fa3fa9ead"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "LUK.2.9-10",
-      "width": 1080,
-      "height": 1920,
+      "passage_id": "LUK.2.11",
+      "width": 1280,
+      "height": 2276,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=0ecac052fd38",
-      "sha256": "0ecac052fd3807706bf866e5facadce9b674ab698b72e8a02bfa232a8b8ef57d"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=1b69bd09c9cd",
+      "sha256": "1b69bd09c9cd3857cf88baaf2aa40b3161c09e0dc848ecee84efc0812e3d6f17"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "LUK.2.11",
+      "width": 1280,
+      "height": 2276,
+      "aspect_ratio": 0.562,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=d7197cdb90b8",
+      "sha256": "d7197cdb90b803c02fccb5e21869e1962ecab101859c2c117e31441804b0be0e"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "LUK.2.11",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-3.jpg?v=21987d8382f9",
+      "sha256": "21987d8382f9c144d5e8592b406ec4ee633278e9a3d9d2666145a2d0e06c8889"
     },
     {
       "attribution": "© YouVersion",
@@ -50,38 +70,18 @@
       "width": 1080,
       "height": 1920,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=9f2ac9dc14bd",
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-4.jpg?v=9f2ac9dc14bd",
       "sha256": "9f2ac9dc14bde595b7920df20b787c3d8d5347a97978b981057931b294fa3211"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "LUK.2.10",
-      "width": 1080,
-      "height": 1920,
-      "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-3.jpg?v=cd673dd9cc0d",
-      "sha256": "cd673dd9cc0d06fcefee84abd0c84169477ab4e6dc013a795d0ede40ce1aed1d"
-    },
-    {
-      "attribution": "© YouVersion",
-      "language_tag": "en",
       "passage_id": "LUK.2.9-12",
       "width": 1080,
       "height": 1920,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-4.jpg?v=d9c03fd4ba04",
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-5.jpg?v=d9c03fd4ba04",
       "sha256": "d9c03fd4ba040aa9a7b3cef48d0f383d930f7e3606a63c2d42fb7dffc70af374"
-    },
-    {
-      "attribution": "© YouVersion",
-      "language_tag": "en",
-      "passage_id": "LUK.2.9",
-      "width": 1080,
-      "height": 1920,
-      "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-5.jpg?v=3120609d8ad0",
-      "sha256": "3120609d8ad06f24b69763d307be68eff785c00e68f48e8e3bf1cb3b0409f532"
     },
     {
       "attribution": "© YouVersion",
