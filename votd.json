@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-25",
-  "day_of_year": 359,
-  "passage_id": "MAT.1.21",
-  "reference": "Matthew 1:21",
-  "text": "She will give birth to a son, and you are to give him the name Jesus, because he will save his people from their sins.”",
+  "date": "2026-12-26",
+  "day_of_year": 360,
+  "passage_id": "COL.3.23",
+  "reference": "Colossians 3:23",
+  "text": "Whatever you do, work at it with all your heart, as working for the Lord, not for human masters,",
   "version": {
     "id": 111,
     "abbreviation": "NIV",
@@ -15,93 +15,73 @@
   "image": {
     "attribution": "© YouVersion",
     "language_tag": "en",
-    "passage_id": "MAT.1.21",
+    "passage_id": "COL.3.23-24",
     "width": 1280,
     "height": 1280,
     "aspect_ratio": 1.0,
-    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=8751ddd3f3bc",
-    "sha256": "8751ddd3f3bc47d96822f156d17f8329725a514716a98adff6549587b1b105b3"
+    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=fdbfe3bb84e1",
+    "sha256": "fdbfe3bb84e1059d351b958ab4f17fdb43c28642328499d37136e3484987eb0e"
   },
   "images": [
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "MAT.1.21",
+      "passage_id": "COL.3.23-24",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=8751ddd3f3bc",
-      "sha256": "8751ddd3f3bc47d96822f156d17f8329725a514716a98adff6549587b1b105b3"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=fdbfe3bb84e1",
+      "sha256": "fdbfe3bb84e1059d351b958ab4f17fdb43c28642328499d37136e3484987eb0e"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "MAT.1.21",
+      "passage_id": "COL.3.23-24",
       "width": 1280,
       "height": 2276,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=e9c118c85454",
-      "sha256": "e9c118c854546fadf2ef44e7c454635b1007da1b499fec75525611789807d5a3"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=e596e70670e6",
+      "sha256": "e596e70670e63b55cbce0c31e344590445e729e5922f86d76cff2579490c039b"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "MAT.1.21",
+      "passage_id": "COL.3.23",
       "width": 1280,
       "height": 2276,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=6ef3ef719cc6",
-      "sha256": "6ef3ef719cc689beffc60cc6731135f9c5918770ec1eefbd9c2e7adf8adfbe27"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=f10730081eac",
+      "sha256": "f10730081eacd09bef48a88fedb5e9777682ae9cd32e178f976c37b6234e6fcd"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "MAT.1.21",
+      "passage_id": "COL.3.23-24",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-3.jpg?v=6b0d4174d32e",
-      "sha256": "6b0d4174d32eb8c98a67d320bf2f4880ecfc6ad879c144f6e64c7c25226c9d1e"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-3.jpg?v=5da5328f18b0",
+      "sha256": "5da5328f18b085f2bc7c259b0226681d5c7aa14c0d5278392bebfc0fc20873e7"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "MAT.1.21",
+      "passage_id": "COL.3.23-24",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-4.jpg?v=ba39517008e2",
-      "sha256": "ba39517008e22e0fa96cddf7767f060d4fcea0fa2b98e3d2bf94f1e08c26cbe8"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-4.jpg?v=9d1f28091136",
+      "sha256": "9d1f2809113660119c717bcb07a3144beaa6a37e3ed16011e0e3cf3197cdbfda"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "MAT.1.21",
-      "width": 1280,
+      "passage_id": "COL.3.23",
+      "width": 720,
       "height": 1280,
-      "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-5.jpg?v=0d4f69ef282c",
-      "sha256": "0d4f69ef282c2edde913d7cdd51fa75907c5fb858f39cf4f8ef4d3d6dfb690d5"
-    },
-    {
-      "attribution": "© YouVersion",
-      "language_tag": "en",
-      "passage_id": "MAT.1.19-21",
-      "width": 1080,
-      "height": 1920,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-6.jpg?v=06f9f513bac4",
-      "sha256": "06f9f513bac4506fed8975941f1517cd6c35d06e2b0ada7ae12bf79cdbfd0a38"
-    },
-    {
-      "attribution": "© YouVersion",
-      "language_tag": "en",
-      "passage_id": "MAT.1.20-21",
-      "width": 1080,
-      "height": 1920,
-      "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-7.jpg?v=513d4e01b6fe",
-      "sha256": "513d4e01b6feb254d7dad5211f900a2e332d89688d313d76c0f348b4414dde8c"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-5.jpg?v=cf68548e834c",
+      "sha256": "cf68548e834c8fd1d60cc2cc1a468667c795b8d57d439d136c1f3887f969ccab"
     }
   ]
 }
