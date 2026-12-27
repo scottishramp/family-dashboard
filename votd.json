@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-26",
-  "day_of_year": 360,
-  "passage_id": "COL.3.23",
-  "reference": "Colossians 3:23",
-  "text": "Whatever you do, work at it with all your heart, as working for the Lord, not for human masters,",
+  "date": "2026-12-27",
+  "day_of_year": 361,
+  "passage_id": "PRO.27.17",
+  "reference": "Proverbs 27:17",
+  "text": "As iron sharpens iron, so one person sharpens another.",
   "version": {
     "id": 111,
     "abbreviation": "NIV",
@@ -15,73 +15,63 @@
   "image": {
     "attribution": "© YouVersion",
     "language_tag": "en",
-    "passage_id": "COL.3.23-24",
+    "passage_id": "PRO.27.17",
     "width": 1280,
     "height": 1280,
     "aspect_ratio": 1.0,
-    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=fdbfe3bb84e1",
-    "sha256": "fdbfe3bb84e1059d351b958ab4f17fdb43c28642328499d37136e3484987eb0e"
+    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=8b572b84f1b2",
+    "sha256": "8b572b84f1b2347c26412135acfd9fe3ebdf347d5ff3e06f9db07ed7113b26b5"
   },
   "images": [
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "COL.3.23-24",
+      "passage_id": "PRO.27.17",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=fdbfe3bb84e1",
-      "sha256": "fdbfe3bb84e1059d351b958ab4f17fdb43c28642328499d37136e3484987eb0e"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=8b572b84f1b2",
+      "sha256": "8b572b84f1b2347c26412135acfd9fe3ebdf347d5ff3e06f9db07ed7113b26b5"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "COL.3.23-24",
+      "passage_id": "PRO.27.17",
       "width": 1280,
       "height": 2276,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=e596e70670e6",
-      "sha256": "e596e70670e63b55cbce0c31e344590445e729e5922f86d76cff2579490c039b"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=f2ab4647e88b",
+      "sha256": "f2ab4647e88b339bba8263656380c9ef06f549252562b51bacdc2c9d6fbbddf3"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "COL.3.23",
-      "width": 1280,
-      "height": 2276,
+      "passage_id": "PRO.27.17",
+      "width": 1080,
+      "height": 1920,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=f10730081eac",
-      "sha256": "f10730081eacd09bef48a88fedb5e9777682ae9cd32e178f976c37b6234e6fcd"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=c84c5804d011",
+      "sha256": "c84c5804d011f3302beb27b1e4f5a947d3e90e172a3e115e2236ab6aced5d935"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "COL.3.23-24",
+      "passage_id": "PRO.27.17",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-3.jpg?v=5da5328f18b0",
-      "sha256": "5da5328f18b085f2bc7c259b0226681d5c7aa14c0d5278392bebfc0fc20873e7"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-3.jpg?v=34311979e31d",
+      "sha256": "34311979e31db0168936b113cbc678585639b2eedf7fa8edcf1ec55470ebdc2a"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "COL.3.23-24",
-      "width": 1280,
-      "height": 1280,
-      "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-4.jpg?v=9d1f28091136",
-      "sha256": "9d1f2809113660119c717bcb07a3144beaa6a37e3ed16011e0e3cf3197cdbfda"
-    },
-    {
-      "attribution": "© YouVersion",
-      "language_tag": "en",
-      "passage_id": "COL.3.23",
-      "width": 720,
-      "height": 1280,
+      "passage_id": "PRO.27.17",
+      "width": 1080,
+      "height": 1920,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-5.jpg?v=cf68548e834c",
-      "sha256": "cf68548e834c8fd1d60cc2cc1a468667c795b8d57d439d136c1f3887f969ccab"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-4.jpg?v=37ad98c4db59",
+      "sha256": "37ad98c4db592b02be48aad5334c1d106778427723a7cfa5e21f06caf69e38ba"
     }
   ]
 }
