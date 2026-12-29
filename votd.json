@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
-  "day_of_year": 362,
-  "passage_id": "1TH.5.11",
-  "reference": "1 Thessalonians 5:11",
-  "text": "Therefore encourage one another and build each other up, just as in fact you are doing.",
+  "date": "2026-12-29",
+  "day_of_year": 363,
+  "passage_id": "PHP.1.6",
+  "reference": "Philippians 1:6",
+  "text": "being confident of this, that he who began a good work in you will carry it on to completion until the day of Christ Jesus.",
   "version": {
     "id": 111,
     "abbreviation": "NIV",
@@ -15,33 +15,93 @@
   "image": {
     "attribution": "© YouVersion",
     "language_tag": "en",
-    "passage_id": "1TH.5.11",
+    "passage_id": "PHP.1.6",
     "width": 1280,
     "height": 1280,
     "aspect_ratio": 1.0,
-    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=35b3980cce1c",
-    "sha256": "35b3980cce1c41a4201140ae372d16fb45bc351cffefa0cb8026471a6a1562a2"
+    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=3553d9b8ef4c",
+    "sha256": "3553d9b8ef4cc964b20d963bdee35c25a893fb7ba76b9ea67d52fe9c539b27bc"
   },
   "images": [
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "1TH.5.11",
+      "passage_id": "PHP.1.6",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=35b3980cce1c",
-      "sha256": "35b3980cce1c41a4201140ae372d16fb45bc351cffefa0cb8026471a6a1562a2"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=3553d9b8ef4c",
+      "sha256": "3553d9b8ef4cc964b20d963bdee35c25a893fb7ba76b9ea67d52fe9c539b27bc"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "1TH.5.11",
-      "width": 1280,
-      "height": 2276,
+      "passage_id": "PHP.1.6",
+      "width": 1080,
+      "height": 1920,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=ba377cb05bde",
-      "sha256": "ba377cb05bde17746844973d9215de5c7bd21d81d67ac40916eabb797e5fa3e7"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=cb0cf42babcf",
+      "sha256": "cb0cf42babcf3ca0b39ea1079bc17136991b99da547ec2afffed05bda8fdcb71"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "PHP.1.6",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": 0.562,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=641cec0574fd",
+      "sha256": "641cec0574fdf447eb743d9806b2fc8ccfbfaf0e3e7c830ab475a3c340908851"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "PHP.1.6",
+      "width": 1100,
+      "height": 1956,
+      "aspect_ratio": 0.562,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-3.jpg?v=d4dc39b72959",
+      "sha256": "d4dc39b72959d34fdff23668d2b575ea5312e939fdfc2bc1ee8e6b4b8920dbfb"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "PHP.1.6",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-4.jpg?v=e5b5004edc37",
+      "sha256": "e5b5004edc37d34ce260934492478cb7c6d6290e613c6267db12a4ca60bafed7"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "PHP.1.6",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-5.jpg?v=a0985feb532c",
+      "sha256": "a0985feb532c6df01062036ac61e256e33443c55a034893d9c6e7abba0a3bef9"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "PHP.1.6",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-6.jpg?v=42187be94b7f",
+      "sha256": "42187be94b7fdb4c48268e914fa8004ffba309f8cedda80a22aab181773001ba"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "PHP.1.6",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": 0.562,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-7.jpg?v=fd9fba73a8c4",
+      "sha256": "fd9fba73a8c4568bc32861732f3516cb313b6597751d15567b474e9836912c73"
     }
   ]
 }
