@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
-  "day_of_year": 364,
-  "passage_id": "2CH.15.7",
-  "reference": "2 Chronicles 15:7",
-  "text": "But as for you, be strong and do not give up, for your work will be rewarded.”",
+  "date": "2026-12-31",
+  "day_of_year": 365,
+  "passage_id": "2CO.5.17",
+  "reference": "2 Corinthians 5:17",
+  "text": "Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!",
   "version": {
     "id": 111,
     "abbreviation": "NIV",
@@ -15,33 +15,93 @@
   "image": {
     "attribution": "© YouVersion",
     "language_tag": "en",
-    "passage_id": "2CH.15.7",
+    "passage_id": "2CO.5.17",
     "width": 1280,
     "height": 1280,
     "aspect_ratio": 1.0,
-    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=d1b052495ec9",
-    "sha256": "d1b052495ec9a40145b535830826eac4b8e1cc2958b4d16041105d33d3a0e09a"
+    "url": "https://scottishramp.github.io/family-dashboard/votd-image.jpg?v=f2201abc8439",
+    "sha256": "f2201abc84391676c13676bf6076fb19cee200ae10aa7265da9d0239af4ed325"
   },
   "images": [
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "2CH.15.7",
+      "passage_id": "2CO.5.17",
       "width": 1280,
       "height": 1280,
       "aspect_ratio": 1.0,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=d1b052495ec9",
-      "sha256": "d1b052495ec9a40145b535830826eac4b8e1cc2958b4d16041105d33d3a0e09a"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-0.jpg?v=f2201abc8439",
+      "sha256": "f2201abc84391676c13676bf6076fb19cee200ae10aa7265da9d0239af4ed325"
     },
     {
       "attribution": "© YouVersion",
       "language_tag": "en",
-      "passage_id": "2CH.15.7",
+      "passage_id": "2CO.5.17",
+      "width": 1280,
+      "height": 2276,
+      "aspect_ratio": 0.562,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=1ae15763b06c",
+      "sha256": "1ae15763b06cacc1cf21a49bcd45c2816657aea52228ee15a5af6c323fa6c653"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "2CO.5.17",
       "width": 1080,
       "height": 1920,
       "aspect_ratio": 0.562,
-      "url": "https://scottishramp.github.io/family-dashboard/votd-image-1.jpg?v=2aa53cb11f3c",
-      "sha256": "2aa53cb11f3c0943dbb5b6ccff9faead719ebf81c87ec4dd6f4a096400fdb3fd"
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-2.jpg?v=29d1589176fb",
+      "sha256": "29d1589176fb9dea00434ed6d7a6ffa8aeabc5149d1ccc8aa9160df6fefa2199"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "2CO.5.17",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-3.jpg?v=9fe1aaa64323",
+      "sha256": "9fe1aaa643239b714b3345a533ccfbc6e90c20ff89ad03d3afec158b505ad495"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "2CO.5.17",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-4.jpg?v=666a37414377",
+      "sha256": "666a374143770cb57f1387e7791226a8a8396825c5c638348d78fe3059455c22"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "2CO.5.17",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-5.jpg?v=4c879e481f5f",
+      "sha256": "4c879e481f5f5a12b26117306c2b9782c59a1b27e106308040a9a50894ff2095"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "2CO.5.17",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-6.jpg?v=7eef7eeaf72e",
+      "sha256": "7eef7eeaf72ec410960710c2a985f9012ad15bf2fc3e90a9745195d42c4251d6"
+    },
+    {
+      "attribution": "© YouVersion",
+      "language_tag": "en",
+      "passage_id": "2CO.5.17",
+      "width": 1280,
+      "height": 1280,
+      "aspect_ratio": 1.0,
+      "url": "https://scottishramp.github.io/family-dashboard/votd-image-7.jpg?v=e610a79198da",
+      "sha256": "e610a79198dab9da33e8d269c519fd29d0d467cd54d10802746596bae8e78be0"
     }
   ]
 }
